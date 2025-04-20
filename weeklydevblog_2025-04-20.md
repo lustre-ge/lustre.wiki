@@ -1,4 +1,4 @@
-# Lustre Weekly Dev Update – April 20, 2025
+# Weekly Dev Update – April 20, 2025
 
 This week’s update is entirely focused on the continued development and performance benchmarking of the `lustre_voxel` library. The priority was bringing block caching performance into sub-nanosecond territory while adhering strictly to Data-Oriented Design (DOD) and Data-Oriented Programming (DOP) standards.
 
